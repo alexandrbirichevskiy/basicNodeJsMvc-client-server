@@ -1,0 +1,23 @@
+{
+  "name": "simple-mcp-server",
+  "version": "1.0.0",
+  "description": "Простой MCP сервер на Node.js",
+  "type": "module",
+  "bin": {
+    "simple-mcp-server": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=25.2.1"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "zod": "^3.25.76"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
